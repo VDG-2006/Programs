@@ -35,6 +35,8 @@ public class Main {
                 default:System.out.println("Invalid choice");
                     break;
             }
+            System.out.println("---------------------------------------------------------------------------------------------------");
         }while(ch!=4);
+        sc.close();
     }
 }
